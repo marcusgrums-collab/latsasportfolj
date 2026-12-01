@@ -1,0 +1,72 @@
+# =====================================================================
+#  INSTÄLLNINGAR FÖR LÅTSASPORTFÖLJEN
+#
+#  Så här läser du filen:
+#  - Allt efter ett #-tecken är en förklaring och påverkar ingenting.
+#  - Ändra bara värdet efter kolon (:). Behåll mellanslaget efter kolon.
+#  - Decimaltal skrivs med PUNKT, t.ex. 0.25 (inte 0,25).
+#  - Gör du fel så stannar programmet och talar om vad som är fel.
+#    Inga pengar (låtsas eller riktiga) kan försvinna av det.
+# =====================================================================
+
+
+# ---------- Grundinställningar ----------
+
+# Hur många fiktiva kronor portföljen startar med.
+# OBS: Gäller bara när portföljen startar från början. Att ändra här
+# efteråt påverkar inte en portfölj som redan är igång.
+startkapital: 100000
+
+# Risknivå. Välj ett av orden:  försiktig   mellan   offensiv
+#
+#   försiktig: 20 aktier, säljer en aktie som fallit 12 % från toppen,
+#              minst 5 % kassa, max 25 % i en bransch, max 7 % per aktie.
+#   mellan:    15 aktier, säljer vid 15 % fall, minst 3 % kassa,
+#              max 30 % i en bransch, max 10 % per aktie.  (rekommenderas)
+#   offensiv:  10 aktier, säljer vid 20 % fall, minst 2 % kassa,
+#              max 40 % i en bransch, max 10 % per aktie.
+risknivå: mellan
+
+
+# ---------- Jämförelse med index ----------
+
+# Hur stor del av jämförelseindexet som är svenskt (OMXS30).
+# Resten är amerikanskt (S&P 500). 0.5 betyder hälften var.
+jämförelse_andel_sverige: 0.5
+
+
+# ---------- Avgifter (som hos Avanza/Nordnet, courtageklass Mini) ----------
+
+# Courtage = avgiften till mäklaren för varje köp eller försäljning.
+courtage_procent: 0.25          # procent av affärens storlek
+courtage_minst_kr: 1            # lägsta courtage för svenska aktier, i kronor
+courtage_usa_minst_dollar: 1    # lägsta courtage för amerikanska aktier, i dollar
+
+# Valutaväxlingsavgift: tas när kronor växlas till dollar och tillbaka.
+valutaavgift_procent: 0.25
+
+# Spread och slippage: man köper alltid lite dyrare och säljer lite billigare
+# än "mittenpriset". Detta är hur mycket sämre pris programmet räknar med.
+spread_sverige_procent: 0.10
+spread_usa_procent: 0.05
+
+# Skatt som dras på amerikanska utdelningar (normalt 15 %).
+kallskatt_usa_procent: 15
+
+
+# ---------- Historiskt test ----------
+
+# Hur många år bakåt det historiska testet ska gå.
+historiskt_test_ar: 5
+
+
+# ---------- Avancerat (behöver normalt inte ändras) ----------
+# Lämna tomt efter kolon för att använda risknivåns värde.
+# Fyll i en siffra för att skriva över risknivån för just den regeln.
+
+antal_aktier:                 # hur många aktier portföljen siktar på att äga
+stop_loss_procent:            # sälj om aktien fallit så här mycket från sin topp
+minsta_kassa_procent:         # så här mycket kassa ska alltid finnas kvar
+max_andel_per_aktie_procent:  # högsta andel av portföljen i en aktie
+max_andel_per_bransch_procent:  # högsta andel i en och samma bransch
+max_andel_per_land_procent:   # högsta andel i Sverige respektive USA (70 = 70 %)

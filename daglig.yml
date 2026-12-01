@@ -1,0 +1,42 @@
+# Kör låtsasportföljen varje vardag kl. 22:45 svensk vintertid (23:45 sommartid),
+# alltså efter att både Stockholm och New York har stängt.
+name: Daglig körning
+
+on:
+  schedule:
+    - cron: "45 21 * * 1-5"
+  workflow_dispatch:   # gör att man kan starta en körning för hand under fliken Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latsasportfolj
+  cancel-in-progress: false
+
+jobs:
+  kor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Installera
+        run: pip install -r requirements.txt
+      - name: Kontrollera att räkningen stämmer
+        run: python -m pytest -q tester
+      - name: Kör portföljen
+        run: python kor.py
+      - name: Spara resultatet
+        if: always()
+        run: |
+          git config user.name "Låtsasportföljen"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet && exit 0
+          git commit -m "Daglig körning $(TZ=Europe/Stockholm date +'%Y-%m-%d')"
+          git pull --rebase
+          git push
