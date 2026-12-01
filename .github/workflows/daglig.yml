@@ -1,0 +1,76 @@
+# Låtsasportföljen – automatisk körning
+# - Varje vardag kl. 22:45 svensk vintertid (23:45 sommartid): daglig körning
+# - Den 1:a varje månad, och när installningar.yaml ändras: historiskt test
+# - Fliken Actions -> "Daglig körning" -> "Run workflow": kör för hand
+name: Daglig körning
+
+on:
+  schedule:
+    - cron: "45 21 * * 1-5"
+    - cron: "17 5 1 * *"
+  push:
+    paths: ["installningar.yaml"]
+  workflow_dispatch:
+    inputs:
+      vad:
+        description: "Vad ska köras?"
+        type: choice
+        options: ["daglig körning", "historiskt test"]
+        default: "daglig körning"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latsasportfolj
+  cancel-in-progress: false
+
+jobs:
+  kor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ordna filerna i rätt mappar (behövs bara första gången)
+        run: |
+          git config user.name "Låtsasportföljen"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ ! -d portfolj ]; then
+            mkdir -p portfolj tester docs data
+            for f in __init__ aktielista bokforing data historik installningar kostnader lagring motor rapport statistik strategi syntetisk; do
+              git mv "$f.py" portfolj/
+            done
+            git mv test_*.py tester/
+            git rm -q --ignore-unmatch daglig.yml historiskt.yml "download" "download (1)" "download (2)"
+            printf '__pycache__/\n*.pyc\n.pytest_cache/\n*.tmp\n' > .gitignore
+            touch docs/.nojekyll data/.gitkeep
+            git add -A
+            git commit -m "Ordnar filerna i rätt mappar"
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installera
+        run: pip install -r requirements.txt
+
+      - name: Kontrollera att räkningen stämmer
+        run: python -m pytest -q tester
+
+      - name: Kör portföljen
+        if: github.event_name != 'push' && github.event.schedule != '17 5 1 * *' && inputs.vad != 'historiskt test'
+        run: python kor.py
+
+      - name: Kör historiskt test
+        if: github.event_name == 'push' || github.event.schedule == '17 5 1 * *' || inputs.vad == 'historiskt test'
+        run: python kor.py --historiskt
+
+      - name: Spara resultatet
+        if: always()
+        run: |
+          git add -A data docs
+          git diff --cached --quiet || git commit -m "Körning $(TZ=Europe/Stockholm date +'%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
