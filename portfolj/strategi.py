@@ -20,6 +20,8 @@ LAND = {SVERIGE: "Sverige", USA: "USA"}
 
 
 def procent(x, decimaler=0):
+    if round(x * 100, decimaler) == 0 and x != 0:
+        decimaler = 1   # visa t.ex. "−0,3 %" i stället för "−0 %"
     s = f"{x * 100:+.{decimaler}f}".replace(".", ",").replace("-", "−")
     return s + " %"
 
@@ -110,6 +112,11 @@ def ombalansera(t, cfg, sig, info, innehav, varde, karens, vardering_sek, fx=1.0
     vikt = cfg.mal_vikt
     max_bransch = max(1, int(math.floor(cfg.max_andel_per_bransch_procent / 100 / vikt + 1e-9)))
     max_land = max(1, int(math.floor(cfg.max_andel_per_land_procent / 100 * N + 1e-9)))
+    if cfg.marknadsfilter == "hela" and not all(upptrend.values()) and any(upptrend.values()):
+        # Ett land är i nedtrend: det andra landet får då fylla hela portföljen,
+        # så att pengarna inte ligger oanvända i onödan.
+        max_land = N
+        logg.append("Eftersom bara ett land är i upptrend får det landet stå för hela portföljen just nu.")
     bransch_n, land_n = {}, {}
     for k in behall:
         bransch_n[info.get(k, innehav[k])["bransch"]] = bransch_n.get(info.get(k, innehav[k])["bransch"], 0) + 1
@@ -145,7 +152,7 @@ def ombalansera(t, cfg, sig, info, innehav, varde, karens, vardering_sek, fx=1.0
                                   f"{LAND[i['marknad']]}."})
     if hoppade:
         logg.append("Hoppade över för att hålla spridningen: " + "; ".join(hoppade[:6]) +
-                    (" m.fl." if len(hoppade) > 6 else "") + ".")
+                    (" med flera" if len(hoppade) > 6 else "") + ".")
     if antal < N:
         logg.append(f"Hittade bara {antal} aktier som uppfyller alla krav (målet är {N}). "
                     f"Resten får ligga kvar som kassa tills läget förbättras.")
@@ -161,7 +168,7 @@ def dagliga_kontroller(t, cfg, sig, innehav, varde, vardering_sek, fx):
         if pd.isna(c):
             continue
         fall = c / h["hogsta_kurs"] - 1
-        if fall <= -cfg.stop_loss_procent / 100:
+        if cfg.stop_loss_procent > 0 and fall <= -cfg.stop_loss_procent / 100:
             salj.append(_salj(kod, None, f"Stop-loss: kursen har fallit {procent(fall)} från sin högsta "
                                          f"stängning sedan köpet. Gränsen är −{cfg.stop_loss_procent:g} %. "
                                          f"Säljer för att begränsa förlusten.", stop=True))

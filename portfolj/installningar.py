@@ -40,6 +40,7 @@ class Installningar:
     max_andel_per_aktie_procent: float = 10
     max_andel_per_bransch_procent: float = 30
     max_andel_per_land_procent: float = 70
+    marknadsfilter: str = "per_land"   # "per_land" eller "hela"
 
     # Fasta regler (inte i filen, men samlade här)
     momentum_dagar: int = 252        # ca 12 månader börsdagar
@@ -82,6 +83,12 @@ def skapa_installningar(data: dict) -> Installningar:
     for nyckel, v in data.items():
         if nyckel == "risknivå" or v is None:
             continue
+        if nyckel == "marknadsfilter":
+            v = str(v).strip().lower().replace(" ", "_")
+            if v not in ("per_land", "hela"):
+                raise FelIInstallningar("marknadsfilter måste vara per_land eller hela.")
+            varden[nyckel] = v
+            continue
         if nyckel not in fält:
             raise FelIInstallningar(f"Okänd inställning '{nyckel}'. Kontrollera stavningen.")
         try:
@@ -103,7 +110,8 @@ def _kontrollera(c: Installningar):
     krav(c.startkapital >= 10000, "startkapital bör vara minst 10 000 kr.")
     krav(0 <= c.jämförelse_andel_sverige <= 1, "jämförelse_andel_sverige måste vara mellan 0 och 1.")
     krav(3 <= c.antal_aktier <= 40, "antal_aktier måste vara mellan 3 och 40.")
-    krav(1 <= c.stop_loss_procent <= 60, "stop_loss_procent måste vara mellan 1 och 60.")
+    krav(c.stop_loss_procent == 0 or 1 <= c.stop_loss_procent <= 60,
+         "stop_loss_procent måste vara 0 (ingen stop-loss) eller mellan 1 och 60.")
     krav(0 < c.minsta_kassa_procent < 50, "minsta_kassa_procent måste vara mellan 0 och 50.")
     krav(1 <= c.max_andel_per_aktie_procent <= 10,
          "max_andel_per_aktie_procent får vara högst 10 (det är en av grundreglerna).")
