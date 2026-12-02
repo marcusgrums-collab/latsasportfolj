@@ -1,14 +1,7 @@
 ﻿datum;typ;text
-2026-11-30;start;Portföljen startar med 100 000 kr i fiktiva pengar.
-2026-11-30;manad;Månadens genomgång av portföljen:
-2026-11-30;manad;Sverige: börsen ligger +4 % jämfört med sitt 200-dagarssnitt (upptrend).
-2026-11-30;manad;USA: börsen ligger under sitt 200-dagarssnitt (−0 %). Försiktighetsregel: inga nya köp i USA just nu.
-2026-11-30;manad;94 av 179 aktier klarar kraven (stigit senaste året och över 200-dagarssnittet).
-2026-11-30;manad;"Hoppade över för att hålla spridningen: Industrivärden C (Sverige har redan max andel); Evolution (Sverige har redan max andel); Nordnet (Sverige har redan max andel); Castellum (Sverige har redan max andel); Ericsson B (Sverige har redan max andel); Skanska B (Sverige har redan max andel) m.fl.."
-2026-11-30;manad;Hittade bara 10 aktier som uppfyller alla krav (målet är 15). Resten får ligga kvar som kassa tills läget förbättras.
-2026-12-01;manad;Månadens genomgång av portföljen:
-2026-12-01;manad;Sverige: börsen ligger +4 % jämfört med sitt 200-dagarssnitt (upptrend).
-2026-12-01;manad;USA: börsen ligger +1 % jämfört med sitt 200-dagarssnitt (upptrend).
-2026-12-01;manad;94 av 179 aktier klarar kraven (stigit senaste året och över 200-dagarssnittet).
-2026-12-01;manad;Behåller: Sinch, Saab B, Sobi, Swedbank A, Mycronic, Telia, Nibe B, Handelsbanken A, Investor B, Getinge B.
-2026-12-01;manad;Hoppade över för att hålla spridningen: Texas Instruments (branschen Teknik är full).
+2026-12-02;start;Portföljen startar med 100 000 kr i fiktiva pengar.
+2026-12-02;manad;Månadens genomgång av portföljen:
+2026-12-02;manad;Sverige: börsen ligger +4 % jämfört med sitt 200-dagarssnitt (upptrend).
+2026-12-02;manad;USA: börsen ligger +1 % jämfört med sitt 200-dagarssnitt (upptrend).
+2026-12-02;manad;100 av 179 aktier klarar kraven (stigit senaste året och över 200-dagarssnittet).
+2026-12-02;manad;"Hoppade över för att hålla spridningen: FedEx (USA har redan max andel); Deere (en enda aktie kostar ca 6 663 kr  mer än taket per aktie); Amgen (USA har redan max andel); Gilead (USA har redan max andel); Altria (USA har redan max andel); Philip Morris (USA har redan max andel) med flera."

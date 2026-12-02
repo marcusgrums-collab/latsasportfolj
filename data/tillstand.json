@@ -1,0 +1,216 @@
+{
+ "version": 1,
+ "portfolj": {
+  "startkapital": 100000.0,
+  "kassa": 100000.0,
+  "innehav": {},
+  "affarer": [],
+  "utdelningar": [],
+  "justeringar": []
+ },
+ "vantande_order": [
+  {
+   "typ": "kop",
+   "kod": "AMD",
+   "mal_sek": 6466.67,
+   "plats": 1,
+   "motivering": "Aktien har stigit +112 % på ett år (sista månaden ej medräknad) och är nr 1 av 100 i styrka. Kursen ligger +5 % över 200-dagarssnittet, alltså i upptrend. Bransch: Teknik, USA.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "PANW",
+   "mal_sek": 6466.67,
+   "plats": 2,
+   "motivering": "Aktien har stigit +87 % på ett år (sista månaden ej medräknad) och är nr 2 av 100 i styrka. Kursen ligger +40 % över 200-dagarssnittet, alltså i upptrend. Bransch: Teknik, USA.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "TXN",
+   "mal_sek": 6466.67,
+   "plats": 3,
+   "motivering": "Aktien har stigit +84 % på ett år (sista månaden ej medräknad) och är nr 3 av 100 i styrka. Kursen ligger +6 % över 200-dagarssnittet, alltså i upptrend. Bransch: Teknik, USA.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "TGT",
+   "mal_sek": 6466.67,
+   "plats": 4,
+   "motivering": "Aktien har stigit +78 % på ett år (sista månaden ej medräknad) och är nr 4 av 100 i styrka. Kursen ligger +26 % över 200-dagarssnittet, alltså i upptrend. Bransch: Dagligvaror, USA.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "COP",
+   "mal_sek": 6466.67,
+   "plats": 5,
+   "motivering": "Aktien har stigit +66 % på ett år (sista månaden ej medräknad) och är nr 5 av 100 i styrka. Kursen ligger +12 % över 200-dagarssnittet, alltså i upptrend. Bransch: Energi, USA.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "XOM",
+   "mal_sek": 6466.67,
+   "plats": 6,
+   "motivering": "Aktien har stigit +57 % på ett år (sista månaden ej medräknad) och är nr 6 av 100 i styrka. Kursen ligger +4 % över 200-dagarssnittet, alltså i upptrend. Bransch: Energi, USA.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "SINCH.ST",
+   "mal_sek": 6466.67,
+   "plats": 7,
+   "motivering": "Aktien har stigit +56 % på ett år (sista månaden ej medräknad) och är nr 7 av 100 i styrka. Kursen ligger +11 % över 200-dagarssnittet, alltså i upptrend. Bransch: Teknik, Sverige.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "SSAB-B.ST",
+   "mal_sek": 6466.67,
+   "plats": 8,
+   "motivering": "Aktien har stigit +54 % på ett år (sista månaden ej medräknad) och är nr 8 av 100 i styrka. Kursen ligger +3 % över 200-dagarssnittet, alltså i upptrend. Bransch: Råvaror, Sverige.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "CVX",
+   "mal_sek": 6466.67,
+   "plats": 9,
+   "motivering": "Aktien har stigit +53 % på ett år (sista månaden ej medräknad) och är nr 9 av 100 i styrka. Kursen ligger +9 % över 200-dagarssnittet, alltså i upptrend. Bransch: Energi, USA.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "MRK",
+   "mal_sek": 6466.67,
+   "plats": 10,
+   "motivering": "Aktien har stigit +50 % på ett år (sista månaden ej medräknad) och är nr 10 av 100 i styrka. Kursen ligger +10 % över 200-dagarssnittet, alltså i upptrend. Bransch: Hälsovård, USA.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "LMT",
+   "mal_sek": 6466.67,
+   "plats": 11,
+   "motivering": "Aktien har stigit +49 % på ett år (sista månaden ej medräknad) och är nr 11 av 100 i styrka. Kursen ligger +7 % över 200-dagarssnittet, alltså i upptrend. Bransch: Industri, USA.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "EOG",
+   "mal_sek": 6466.67,
+   "plats": 12,
+   "motivering": "Aktien har stigit +48 % på ett år (sista månaden ej medräknad) och är nr 12 av 100 i styrka. Kursen ligger +9 % över 200-dagarssnittet, alltså i upptrend. Bransch: Energi, USA.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "SWED-A.ST",
+   "mal_sek": 6466.67,
+   "plats": 15,
+   "motivering": "Aktien har stigit +43 % på ett år (sista månaden ej medräknad) och är nr 15 av 100 i styrka. Kursen ligger +13 % över 200-dagarssnittet, alltså i upptrend. Bransch: Finans, Sverige.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "SOBI.ST",
+   "mal_sek": 6466.67,
+   "plats": 18,
+   "motivering": "Aktien har stigit +39 % på ett år (sista månaden ej medräknad) och är nr 18 av 100 i styrka. Kursen ligger +16 % över 200-dagarssnittet, alltså i upptrend. Bransch: Hälsovård, Sverige.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  },
+  {
+   "typ": "kop",
+   "kod": "NIBE-B.ST",
+   "mal_sek": 6466.67,
+   "plats": 22,
+   "motivering": "Aktien har stigit +36 % på ett år (sista månaden ej medräknad) och är nr 22 av 100 i styrka. Kursen ligger +14 % över 200-dagarssnittet, alltså i upptrend. Bransch: Industri, Sverige.",
+   "beslutsdatum": "2026-12-02",
+   "vantat": 0
+  }
+ ],
+ "senast_datum": "2026-12-02",
+ "start_datum": "2026-12-02",
+ "jamforelse": {
+  "SE": {
+   "kod": "XACT-OMXS30.ST",
+   "namn": "OMXS30 (via XACT OMXS30, inkl. utdelningar)",
+   "bas": 497.8999938964844
+  },
+  "US": {
+   "kod": "^SP500TR",
+   "namn": "S&P 500 (inkl. utdelningar)",
+   "bas": 171670.1067814529
+  }
+ },
+ "karens": {},
+ "senaste_ombalansering": "2026-12",
+ "dagsvarden": [
+  {
+   "datum": "2026-12-02",
+   "varde": 100000.0,
+   "kassa": 100000.0,
+   "antal_innehav": 0,
+   "valutakurs": 10.322,
+   "index_blandat": 100000.0,
+   "index_sverige": 100000.0,
+   "index_usa": 100000.0
+  }
+ ],
+ "beslut": [
+  {
+   "datum": "2026-12-02",
+   "typ": "start",
+   "text": "Portföljen startar med 100 000 kr i fiktiva pengar."
+  },
+  {
+   "datum": "2026-12-02",
+   "typ": "manad",
+   "text": "Månadens genomgång av portföljen:"
+  },
+  {
+   "datum": "2026-12-02",
+   "typ": "manad",
+   "text": "Sverige: börsen ligger +4 % jämfört med sitt 200-dagarssnitt (upptrend)."
+  },
+  {
+   "datum": "2026-12-02",
+   "typ": "manad",
+   "text": "USA: börsen ligger +1 % jämfört med sitt 200-dagarssnitt (upptrend)."
+  },
+  {
+   "datum": "2026-12-02",
+   "typ": "manad",
+   "text": "100 av 179 aktier klarar kraven (stigit senaste året och över 200-dagarssnittet)."
+  },
+  {
+   "datum": "2026-12-02",
+   "typ": "manad",
+   "text": "Hoppade över för att hålla spridningen: FedEx (USA har redan max andel); Deere (en enda aktie kostar ca 6 663 kr  mer än taket per aktie); Amgen (USA har redan max andel); Gilead (USA har redan max andel); Altria (USA har redan max andel); Philip Morris (USA har redan max andel) med flera."
+  }
+ ],
+ "korningar": [
+  {
+   "tid": "2026-12-03T00:34+01:00",
+   "dagar": [
+    "2026-12-02"
+   ]
+  }
+ ]
+}
