@@ -10,14 +10,12 @@ from . import motor, rapport, lagring
 from .data import hamta_marknadsdata
 from .statistik import serie, nyckeltal, avgifter
 
-# Varianter som bestämdes I FÖRVÄG (innan resultaten sågs), för att undvika att
-# strategin anpassas efter facit. Alla redovisas, oavsett hur de gick.
-VARIANTER = [
-    ("A. Nuvarande inställningar", {}),
-    ("B. Marknadsfiltret gäller hela portföljen", {"marknadsfilter": "hela"}),
-    ("C. Som B, men stop-loss vid 25 %", {"marknadsfilter": "hela", "stop_loss_procent": 25}),
-    ("D. Som B, men ingen daglig stop-loss", {"marknadsfilter": "hela", "stop_loss_procent": 0}),
-]
+# Varianter att jämföra i det historiska testet. Lägg till rader här för att jämföra
+# flera inställningar sida vid sida (bestäm dem i förväg, så att strategin inte
+# anpassas efter facit). Tom lista = bara de inställningar som portföljen använder.
+# 2 december 2026 jämfördes fyra varianter, och "D" (marknadsfiltret gäller hela
+# portföljen, ingen daglig stop-loss) valdes. Den används nu i installningar.yaml.
+VARIANTER = []
 
 
 def _kor(cfg, data, dagar):

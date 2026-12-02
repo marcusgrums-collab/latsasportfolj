@@ -7,9 +7,9 @@ Programmet körs automatiskt **varje vardagskväll** på GitHubs datorer. Din da
 
 ## Var ser jag resultatet?
 
-Rapporten är en webbsida. Adressen ser ut så här (byt ut `DITTNAMN` mot ditt användarnamn på GitHub):
+Rapporten är en webbsida:
 
-**https://DITTNAMN.github.io/latsasportfolj/**
+**https://marcusgrums-collab.github.io/latsasportfolj/**
 
 Tips: spara den som bokmärke, eller lägg den på hemskärmen i mobilen.
 
@@ -27,10 +27,14 @@ På sidan finns:
 1. En gång i månaden rangordnas cirka 180 aktier (Stockholm Large Cap + de största i USA) efter hur mycket de
    stigit senaste 12 månaderna. Den senaste månaden räknas inte.
 2. Portföljen köper cirka 15 av de starkaste, men bara sådana som är i en uppåtgående trend.
-3. Om hela Stockholmsbörsen eller den amerikanska börsen går nedåt köps inget nytt där.
-4. **Riskregler:** max 10 % i en aktie, max 30 % i en bransch, max 70 % i ett land och alltid minst 3 % kassa.
-   Faller en aktie 15 % från sin topp säljs den (så kallad stop-loss).
-5. Beslut fattas på kvällen och genomförs nästa börsdag till öppningskursen.
+3. Om en av börserna (Stockholm eller USA) går nedåt köps inget nytt där. Det andra landet får då fylla hela
+   portföljen. Bara om båda börserna går nedåt blir pengarna liggande som kassa.
+4. **Riskregler:** max 10 % i en aktie, max 30 % i en bransch, max 70 % i ett land (när båda börserna går uppåt),
+   alltid minst 3 % kassa.
+5. **Förlorare säljs vid månadsgenomgången:** när en aktie fallit under sitt 200-dagarssnitt, gått ner på ett år
+   eller tappat i styrka jämfört med de andra. Någon daglig stop-loss används inte. I det historiska testet
+   sålde den alltför ofta aktier precis innan de vände upp igen.
+6. Beslut fattas på kvällen och genomförs nästa börsdag till öppningskursen.
 
 **Avgifter som hos Avanza/Nordnet (Mini):** courtage 0,25 % (minst 1 kr, eller minst 1 dollar för USA-aktier) och
 valutaväxling 0,25 % åt båda hållen. Dessutom räknar programmet med ett något sämre pris vid varje affär
@@ -58,7 +62,7 @@ Inget går sönder. Nästa körning tar igen alla missade börsdagar i rätt ord
 Rapporten visar en gul ruta om det, och nästa körning tar igen dagen.
 
 **Hur vet jag att räkningen stämmer?**
-Före varje körning går 19 automatiska kontroller. De kontrollerar bland annat att kassan går att räkna fram
+Före varje körning går 21 automatiska kontroller. De kontrollerar bland annat att kassan går att räkna fram
 igen öre för öre och att programmet aldrig använder framtida kurser. Om någon kontroll misslyckas görs ingen
 körning, och GitHub skickar ett mejl till dig.
 
