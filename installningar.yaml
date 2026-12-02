@@ -28,6 +28,13 @@ startkapital: 100000
 risknivå: mellan
 
 
+# Vad som händer när en av börserna (Stockholm eller USA) går nedåt.
+#   per_land:  inga nya köp i det landet, pengarna ligger kvar som kassa.
+#   hela:      inga nya köp i det landet, men det andra landet får fylla
+#              hela portföljen. Bara om båda börserna går nedåt blir det kassa.
+marknadsfilter: per_land
+
+
 # ---------- Jämförelse med index ----------
 
 # Hur stor del av jämförelseindexet som är svenskt (OMXS30).
@@ -65,7 +72,7 @@ historiskt_test_ar: 5
 # Fyll i en siffra för att skriva över risknivån för just den regeln.
 
 antal_aktier:                 # hur många aktier portföljen siktar på att äga
-stop_loss_procent:            # sälj om aktien fallit så här mycket från sin topp
+stop_loss_procent:            # sälj om aktien fallit så här mycket från sin topp (0 = ingen stop-loss)
 minsta_kassa_procent:         # så här mycket kassa ska alltid finnas kvar
 max_andel_per_aktie_procent:  # högsta andel av portföljen i en aktie
 max_andel_per_bransch_procent:  # högsta andel i en och samma bransch

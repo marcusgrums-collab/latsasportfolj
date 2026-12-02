@@ -205,3 +205,23 @@ def test_fel_i_installningar_ger_tydligt_besked():
         skapa_installningar({"max_andel_per_aktie_procent": 25})
     with pytest.raises(FelIInstallningar):
         skapa_installningar({"startkapitl": 5})
+
+
+def test_varianter_marknadsfilter_och_utan_stop_loss():
+    data = syntetisk.skapa(dagar=800, seed=3)
+    for andring in ({"marknadsfilter": "hela"}, {"marknadsfilter": "hela", "stop_loss_procent": 0}):
+        cfg = skapa_installningar(andring)
+        m, st = kor_historiskt(data, cfg)
+        berakn, faktisk = m.p.kontrollera_kassa()
+        assert abs(berakn - faktisk) < 0.01
+        assert all(d["kassa"] >= 0 for d in st["dagsvarden"])
+        if cfg.stop_loss_procent == 0:
+            assert not any(a["motivering"].startswith("Stop-loss") for a in m.p.affarer)
+    with pytest.raises(FelIInstallningar):
+        skapa_installningar({"marknadsfilter": "kanske"})
+
+
+def test_procenttext():
+    from portfolj.strategi import procent
+    assert procent(-0.003) == "−0,3 %"
+    assert procent(0.123) == "+12 %"

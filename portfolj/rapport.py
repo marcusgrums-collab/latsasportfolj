@@ -292,11 +292,10 @@ marknaden plötsligt vänder.</p>
 (senaste månaden räknas inte, den studsar ofta tillbaka).</li>
 <li>Bara aktier som ligger <b>över sitt 200-dagarssnitt</b> (genomsnittskursen de senaste ca 10 månaderna) får köpas,
 det betyder att de är i en upptrend.</li>
-<li>Om en hel börs (Stockholm eller USA) ligger under sitt 200-dagarssnitt köps <b>inget nytt</b> där. Pengarna
-ligger då kvar som kassa.</li>
+<li>Om en hel börs (Stockholm eller USA) ligger under sitt 200-dagarssnitt köps <b>inget nytt</b> där. {filtertext}</li>
 <li><b>Riskregler:</b> max {maxa} % i en aktie, max {maxb} % i en bransch, max {maxl} % i ett land,
 alltid minst {kassa} % kassa.</li>
-<li><b>Stop-loss:</b> faller en aktie {stop} % från sin högsta kurs sedan köpet säljs den nästa dag.</li>
+{stoptext}
 <li>Alla beslut fattas på kvällen och genomförs nästa börsdag till öppningskursen, precis som i verkligheten.</li>
 </ul>
 """
@@ -305,7 +304,13 @@ alltid minst {kassa} % kassa.</li>
 def strategi_html(cfg):
     return STRATEGI_TEXT.format(maxa=f"{cfg.max_andel_per_aktie_procent:g}", maxb=f"{cfg.max_andel_per_bransch_procent:g}",
                                 maxl=f"{cfg.max_andel_per_land_procent:g}", kassa=f"{cfg.minsta_kassa_procent:g}",
-                                stop=f"{cfg.stop_loss_procent:g}")
+                                filtertext=("Det andra landet får då fylla hela portföljen. Är båda börserna i nedtrend "
+                                            "ligger pengarna kvar som kassa." if cfg.marknadsfilter == "hela" else
+                                            "Pengarna ligger då kvar som kassa."),
+                                stoptext=(f"<li><b>Stop-loss:</b> faller en aktie {cfg.stop_loss_procent:g} % från sin högsta "
+                                          f"kurs sedan köpet säljs den nästa dag.</li>" if cfg.stop_loss_procent > 0 else
+                                          "<li><b>Ingen daglig stop-loss:</b> förlorare säljs vid månadsgenomgången, "
+                                          "när de fallit under sitt 200-dagarssnitt eller tappat i styrka.</li>"))
 
 
 # ---------------------------------------------------------------- daglig rapport
@@ -488,6 +493,7 @@ def historisk_rapport(st, cfg, meta):
                   f'<td>{vinn}</td></tr>')
     ut.append('</tbody></table><p class="tyst" style="font-size:.85rem">Första och sista året är inte hela kalenderår.</p></div>')
 
+    ut.append(_varianter_html(meta, indexnamn))
     avg = avgifter(p["affarer"])
     salj = [a for a in p["affarer"] if a["typ"] == "Sälj"]
     vinnande = sum(1 for a in salj if a["resultat_sek"] > 0)
@@ -513,3 +519,38 @@ def historisk_rapport(st, cfg, meta):
               "".join(_affar_html(a) for a in p["affarer"][-60:][::-1]) + '</details></div>')
     ut.append('<h2>Strategin</h2><div class="kort">' + strategi_html(cfg) + '</div>')
     return sida("Låtsasportföljen – historiskt test", "".join(ut))
+
+
+def _varianter_html(meta, indexnamn):
+    v = meta.get("varianter")
+    if not v:
+        return ""
+    ni = meta.get("index") or {}
+    rader = "".join(
+        f'<tr><td>{e(x["namn"])}</td><td class="n {klass(x["total"])}">{pct(x["total"])}</td>'
+        f'<td class="n">{pct(x["arlig"])}</td><td class="n ned">{pct(x["max_nedgang"])}</td>'
+        f'<td class="n">{pct(x["kassa"], 0, False)}</td><td class="n">{x["affarer"]}</td>'
+        f'<td class="n">{kr(x["avgifter"])}</td></tr>' for x in v)
+    if ni:
+        rader += (f'<tr><td><b>{e(indexnamn)}</b> (att jämföra med)</td><td class="n {klass(ni["total"])}">'
+                  f'{pct(ni["total"])}</td><td class="n">{pct(ni["arlig"])}</td>'
+                  f'<td class="n ned">{pct(ni["max_nedgang"])}</td><td class="n">–</td><td class="n">–</td>'
+                  f'<td class="n">0 kr</td></tr>')
+    basta = max(v, key=lambda x: x["total"])
+    if ni and basta["total"] > ni["total"]:
+        dom = (f"Bäst gick {e(basta['namn'])} med {pct(basta['total'])}, mot index {pct(ni['total'])}. "
+               "Den slog alltså index under testperioden, men tänk på förbehållen nedan.")
+    elif ni:
+        dom = ("<b>Ingen av varianterna slog index</b> under testperioden. Bäst gick "
+               f"{e(basta['namn'])} med {pct(basta['total'])}, mot index {pct(ni['total'])}.")
+    else:
+        dom = ""
+    return ('<h2>Jämförelse av varianter</h2><div class="kort tabell">'
+            '<p>Varianterna bestämdes <b>innan</b> resultaten var kända, och alla visas oavsett hur de gick. '
+            'Annars är det lätt att råka "anpassa efter facit": att välja det som råkade fungera just dessa år.</p>'
+            '<table><thead><tr><th>Variant</th><th class="n">Totalt</th><th class="n">Per år</th>'
+            '<th class="n">Största nedgång</th><th class="n">Snitt kassa</th><th class="n">Affärer</th>'
+            f'<th class="n">Avgifter</th></tr></thead><tbody>{rader}</tbody></table>'
+            f'<p class="dom" style="margin-top:14px">{dom}</p>'
+            '<p class="tyst" style="font-size:.85rem">Grafen och tabellerna ovanför visar variant A '
+            '(de inställningar som portföljen använder nu).</p></div>')
