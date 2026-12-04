@@ -13,7 +13,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 490.42999267578125,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 490.42999267578125
+    "senaste_kurs": 451.1400146484375
    },
    "PANW": {
     "antal": 1,
@@ -22,9 +22,9 @@
     "namn": "Palo Alto Networks",
     "bransch": "Teknik",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 461.9100036621094,
+    "hogsta_kurs": 466.6099853515625,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 461.9100036621094
+    "senaste_kurs": 466.6099853515625
    },
    "TXN": {
     "antal": 2,
@@ -35,7 +35,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 294.6300048828125,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 294.6300048828125
+    "senaste_kurs": 282.19000244140625
    },
    "TGT": {
     "antal": 3,
@@ -44,9 +44,9 @@
     "namn": "Target",
     "bransch": "Dagligvaror",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 175.9499969482422,
+    "hogsta_kurs": 176.83999633789062,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 175.9499969482422
+    "senaste_kurs": 176.83999633789062
    },
    "COP": {
     "antal": 4,
@@ -57,7 +57,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 137.57874950408936,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 137.50999450683594
+    "senaste_kurs": 137.3300018310547
    },
    "XOM": {
     "antal": 3,
@@ -66,9 +66,9 @@
     "namn": "Exxon Mobil",
     "bransch": "Energi",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 161.3699951171875,
+    "hogsta_kurs": 162.3000030517578,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 161.3699951171875
+    "senaste_kurs": 162.3000030517578
    },
    "SINCH.ST": {
     "antal": 151,
@@ -79,7 +79,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 42.5425,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 42.08000183105469
+    "senaste_kurs": 42.5099983215332
    },
    "SSAB-B.ST": {
     "antal": 68,
@@ -88,9 +88,9 @@
     "namn": "SSAB B",
     "bransch": "Råvaror",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 94.1940984725952,
+    "hogsta_kurs": 95.63999938964844,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 93.95999908447266
+    "senaste_kurs": 95.63999938964844
    },
    "CVX": {
     "antal": 2,
@@ -101,7 +101,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 212.3300018310547,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 212.3300018310547
+    "senaste_kurs": 212.30999755859375
    },
    "MRK": {
     "antal": 4,
@@ -110,9 +110,9 @@
     "namn": "Merck",
     "bransch": "Hälsovård",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 143.43168061065674,
+    "hogsta_kurs": 144.55999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 142.75
+    "senaste_kurs": 144.55999755859375
    },
    "LMT": {
     "antal": 1,
@@ -121,9 +121,9 @@
     "namn": "Lockheed Martin",
     "bransch": "Industri",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 618.280029296875,
+    "hogsta_kurs": 627.1099853515625,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 618.280029296875
+    "senaste_kurs": 627.1099853515625
    },
    "EOG": {
     "antal": 4,
@@ -134,7 +134,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 151.4056668319702,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 149.75
+    "senaste_kurs": 149.91000366210938
    },
    "SWED-A.ST": {
     "antal": 15,
@@ -145,7 +145,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 411.71128778076167,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 410.3999938964844
+    "senaste_kurs": 408.6000061035156
    },
    "SOBI.ST": {
     "antal": 12,
@@ -154,9 +154,9 @@
     "namn": "Sobi",
     "bransch": "Hälsovård",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 529.5,
+    "hogsta_kurs": 535.5,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 529.5
+    "senaste_kurs": 535.5
    },
    "NIBE-B.ST": {
     "antal": 145,
@@ -167,7 +167,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 44.48443862533569,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 44.27000045776367
+    "senaste_kurs": 44.33000183105469
    }
   },
   "affarer": [
@@ -446,7 +446,7 @@
   "justeringar": []
  },
  "vantande_order": [],
- "senast_datum": "2026-12-03",
+ "senast_datum": "2026-12-04",
  "start_datum": "2026-12-02",
  "jamforelse": {
   "SE": {
@@ -482,6 +482,16 @@
    "index_blandat": 100551.48,
    "index_sverige": 100702.95,
    "index_usa": 100400.01
+  },
+  {
+   "datum": "2026-12-04",
+   "varde": 100148.18,
+   "kassa": 13529.24,
+   "antal_innehav": 15,
+   "valutakurs": 10.3654,
+   "index_blandat": 99825.95,
+   "index_sverige": 100622.62,
+   "index_usa": 99029.27
   }
  ],
  "beslut": [
@@ -527,6 +537,12 @@
    "tid": "2026-12-04T00:24+01:00",
    "dagar": [
     "2026-12-03"
+   ]
+  },
+  {
+   "tid": "2026-12-04T23:36+01:00",
+   "dagar": [
+    "2026-12-04"
    ]
   }
  ]
