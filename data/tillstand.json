@@ -13,7 +13,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 490.42999267578125,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 451.1400146484375
+    "senaste_kurs": 428.69000244140625
    },
    "PANW": {
     "antal": 1,
@@ -24,7 +24,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 466.6099853515625,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 466.6099853515625
+    "senaste_kurs": 455.1400146484375
    },
    "TXN": {
     "antal": 2,
@@ -35,7 +35,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 294.6300048828125,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 282.19000244140625
+    "senaste_kurs": 274.30999755859375
    },
    "TGT": {
     "antal": 3,
@@ -44,9 +44,9 @@
     "namn": "Target",
     "bransch": "Dagligvaror",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 176.83999633789062,
+    "hogsta_kurs": 178.6999969482422,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 176.83999633789062
+    "senaste_kurs": 178.6999969482422
    },
    "COP": {
     "antal": 4,
@@ -57,7 +57,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 137.57874950408936,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 137.3300018310547
+    "senaste_kurs": 136.00999450683594
    },
    "XOM": {
     "antal": 3,
@@ -68,7 +68,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 162.3000030517578,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 162.3000030517578
+    "senaste_kurs": 162.14999389648438
    },
    "SINCH.ST": {
     "antal": 151,
@@ -77,9 +77,9 @@
     "namn": "Sinch",
     "bransch": "Teknik",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 42.5425,
+    "hogsta_kurs": 44.13999938964844,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 42.5099983215332
+    "senaste_kurs": 44.13999938964844
    },
    "SSAB-B.ST": {
     "antal": 68,
@@ -88,9 +88,9 @@
     "namn": "SSAB B",
     "bransch": "Råvaror",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 95.63999938964844,
+    "hogsta_kurs": 96.05999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 95.63999938964844
+    "senaste_kurs": 96.05999755859375
    },
    "CVX": {
     "antal": 2,
@@ -101,7 +101,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 212.3300018310547,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 212.30999755859375
+    "senaste_kurs": 212.02000427246094
    },
    "MRK": {
     "antal": 4,
@@ -112,7 +112,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 144.55999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 144.55999755859375
+    "senaste_kurs": 143.0500030517578
    },
    "LMT": {
     "antal": 1,
@@ -123,7 +123,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 627.1099853515625,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 627.1099853515625
+    "senaste_kurs": 618.239990234375
    },
    "EOG": {
     "antal": 4,
@@ -134,7 +134,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 151.4056668319702,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 149.91000366210938
+    "senaste_kurs": 149.61000061035156
    },
    "SWED-A.ST": {
     "antal": 15,
@@ -145,7 +145,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 411.71128778076167,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 408.6000061035156
+    "senaste_kurs": 411.29998779296875
    },
    "SOBI.ST": {
     "antal": 12,
@@ -156,7 +156,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 535.5,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 535.5
+    "senaste_kurs": 523.0
    },
    "NIBE-B.ST": {
     "antal": 145,
@@ -165,9 +165,9 @@
     "namn": "Nibe B",
     "bransch": "Industri",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 44.48443862533569,
+    "hogsta_kurs": 44.650001525878906,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 44.33000183105469
+    "senaste_kurs": 44.650001525878906
    }
   },
   "affarer": [
@@ -446,7 +446,7 @@
   "justeringar": []
  },
  "vantande_order": [],
- "senast_datum": "2026-12-04",
+ "senast_datum": "2026-12-07",
  "start_datum": "2026-12-02",
  "jamforelse": {
   "SE": {
@@ -492,6 +492,16 @@
    "index_blandat": 99825.95,
    "index_sverige": 100622.62,
    "index_usa": 99029.27
+  },
+  {
+   "datum": "2026-12-07",
+   "varde": 99411.49,
+   "kassa": 13529.24,
+   "antal_innehav": 15,
+   "valutakurs": 10.3158,
+   "index_blandat": 98938.93,
+   "index_sverige": 100321.35,
+   "index_usa": 97556.52
   }
  ],
  "beslut": [
@@ -543,6 +553,12 @@
    "tid": "2026-12-04T23:36+01:00",
    "dagar": [
     "2026-12-04"
+   ]
+  },
+  {
+   "tid": "2026-12-07T23:42+01:00",
+   "dagar": [
+    "2026-12-07"
    ]
   }
  ]
