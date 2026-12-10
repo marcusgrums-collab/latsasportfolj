@@ -13,7 +13,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 490.42999267578125,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 437.8500061035156
+    "senaste_kurs": 407.45001220703125
    },
    "PANW": {
     "antal": 1,
@@ -24,7 +24,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 471.1099853515625,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 455.8699951171875
+    "senaste_kurs": 439.1199951171875
    },
    "TXN": {
     "antal": 2,
@@ -35,7 +35,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 294.6300048828125,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 284.5199890136719
+    "senaste_kurs": 269.7900085449219
    },
    "TGT": {
     "antal": 3,
@@ -46,7 +46,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 178.6999969482422,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 171.77000427246094
+    "senaste_kurs": 164.99000549316406
    },
    "COP": {
     "antal": 4,
@@ -57,7 +57,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 137.57874950408936,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 136.1199951171875
+    "senaste_kurs": 135.1999969482422
    },
    "XOM": {
     "antal": 3,
@@ -68,7 +68,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 163.30999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 163.30999755859375
+    "senaste_kurs": 161.00999450683594
    },
    "SINCH.ST": {
     "antal": 151,
@@ -79,7 +79,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 45.36000061035156,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 44.56999969482422
+    "senaste_kurs": 43.02000045776367
    },
    "SSAB-B.ST": {
     "antal": 68,
@@ -90,7 +90,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 96.05999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 92.37999725341797
+    "senaste_kurs": 90.95999908447266
    },
    "CVX": {
     "antal": 2,
@@ -101,7 +101,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 212.4499969482422,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 212.3699951171875
+    "senaste_kurs": 210.0800018310547
    },
    "MRK": {
     "antal": 4,
@@ -112,7 +112,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 144.55999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 141.91000366210938
+    "senaste_kurs": 139.47999572753906
    },
    "LMT": {
     "antal": 1,
@@ -123,7 +123,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 627.1099853515625,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 621.8099975585938
+    "senaste_kurs": 618.3499755859375
    },
    "EOG": {
     "antal": 4,
@@ -134,7 +134,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 151.4056668319702,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 150.11000061035156
+    "senaste_kurs": 147.92999267578125
    },
    "SWED-A.ST": {
     "antal": 15,
@@ -145,7 +145,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 414.3999938964844,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 414.3999938964844
+    "senaste_kurs": 410.20001220703125
    },
    "SOBI.ST": {
     "antal": 12,
@@ -156,7 +156,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 535.5,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 522.5
+    "senaste_kurs": 517.0
    },
    "NIBE-B.ST": {
     "antal": 145,
@@ -167,7 +167,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 44.650001525878906,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 44.630001068115234
+    "senaste_kurs": 43.630001068115234
    }
   },
   "affarer": [
@@ -446,7 +446,7 @@
   "justeringar": []
  },
  "vantande_order": [],
- "senast_datum": "2026-12-09",
+ "senast_datum": "2026-12-10",
  "start_datum": "2026-12-02",
  "jamforelse": {
   "SE": {
@@ -522,6 +522,16 @@
    "index_blandat": 99301.77,
    "index_sverige": 100582.45,
    "index_usa": 98021.09
+  },
+  {
+   "datum": "2026-12-10",
+   "varde": 98255.52,
+   "kassa": 13529.24,
+   "antal_innehav": 15,
+   "valutakurs": 10.4772,
+   "index_blandat": 97771.11,
+   "index_sverige": 98865.24,
+   "index_usa": 96676.97
   }
  ],
  "beslut": [
@@ -591,6 +601,12 @@
    "tid": "2026-12-09T23:47+01:00",
    "dagar": [
     "2026-12-09"
+   ]
+  },
+  {
+   "tid": "2026-12-10T23:55+01:00",
+   "dagar": [
+    "2026-12-10"
    ]
   }
  ]
