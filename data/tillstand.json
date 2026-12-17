@@ -11,9 +11,9 @@
     "namn": "AMD",
     "bransch": "Teknik",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 490.42999267578125,
+    "hogsta_kurs": 507.17999267578125,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 454.45001220703125
+    "senaste_kurs": 507.17999267578125
    },
    "PANW": {
     "antal": 1,
@@ -24,7 +24,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 471.1099853515625,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 455.2699890136719
+    "senaste_kurs": 465.989990234375
    },
    "TXN": {
     "antal": 2,
@@ -35,7 +35,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 294.6300048828125,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 273.260009765625
+    "senaste_kurs": 290.8800048828125
    },
    "TGT": {
     "antal": 3,
@@ -46,7 +46,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 178.6999969482422,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 162.3699951171875
+    "senaste_kurs": 163.19000244140625
    },
    "COP": {
     "antal": 4,
@@ -57,7 +57,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 137.57874950408936,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 123.54000091552734
+    "senaste_kurs": 127.06999969482422
    },
    "XOM": {
     "antal": 3,
@@ -68,7 +68,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 163.30999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 146.89999389648438
+    "senaste_kurs": 150.1300048828125
    },
    "SINCH.ST": {
     "antal": 151,
@@ -90,7 +90,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 96.05999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 85.30000305175781
+    "senaste_kurs": 88.0
    },
    "CVX": {
     "antal": 2,
@@ -101,7 +101,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 212.4499969482422,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 192.80999755859375
+    "senaste_kurs": 196.74000549316406
    },
    "MRK": {
     "antal": 4,
@@ -112,7 +112,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 144.55999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 134.27000427246094
+    "senaste_kurs": 137.88999938964844
    },
    "LMT": {
     "antal": 1,
@@ -123,7 +123,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 627.1099853515625,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 578.2999877929688
+    "senaste_kurs": 582.6500244140625
    },
    "EOG": {
     "antal": 4,
@@ -134,7 +134,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 151.4056668319702,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 134.25
+    "senaste_kurs": 138.60000610351562
    },
    "SWED-A.ST": {
     "antal": 15,
@@ -145,7 +145,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 414.3999938964844,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 380.5
+    "senaste_kurs": 379.29998779296875
    },
    "SOBI.ST": {
     "antal": 12,
@@ -156,7 +156,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 535.5,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 513.5
+    "senaste_kurs": 511.5
    },
    "NIBE-B.ST": {
     "antal": 145,
@@ -167,7 +167,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 44.650001525878906,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 41.95000076293945
+    "senaste_kurs": 41.90999984741211
    }
   },
   "affarer": [
@@ -446,7 +446,7 @@
   "justeringar": []
  },
  "vantande_order": [],
- "senast_datum": "2026-12-16",
+ "senast_datum": "2026-12-17",
  "start_datum": "2026-12-02",
  "jamforelse": {
   "SE": {
@@ -572,6 +572,16 @@
    "index_blandat": 96519.07,
    "index_sverige": 95711.99,
    "index_usa": 97326.15
+  },
+  {
+   "datum": "2026-12-17",
+   "varde": 97442.66,
+   "kassa": 13529.24,
+   "antal_innehav": 15,
+   "valutakurs": 10.5462,
+   "index_blandat": 98160.7,
+   "index_sverige": 96907.01,
+   "index_usa": 99414.38
   }
  ],
  "beslut": [
@@ -671,6 +681,12 @@
    "tid": "2026-12-16T23:16+01:00",
    "dagar": [
     "2026-12-16"
+   ]
+  },
+  {
+   "tid": "2026-12-17T23:13+01:00",
+   "dagar": [
+    "2026-12-17"
    ]
   }
  ]
