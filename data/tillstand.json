@@ -13,7 +13,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 512.8400268554688,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 512.8400268554688
+    "senaste_kurs": 504.94000244140625
    },
    "PANW": {
     "antal": 1,
@@ -22,9 +22,9 @@
     "namn": "Palo Alto Networks",
     "bransch": "Teknik",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 487.45001220703125,
+    "hogsta_kurs": 493.260009765625,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 487.45001220703125
+    "senaste_kurs": 493.260009765625
    },
    "TXN": {
     "antal": 2,
@@ -35,7 +35,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 299.8999938964844,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 299.8999938964844
+    "senaste_kurs": 299.0299987792969
    },
    "TGT": {
     "antal": 3,
@@ -46,7 +46,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 178.6999969482422,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 166.8300018310547
+    "senaste_kurs": 159.19000244140625
    },
    "COP": {
     "antal": 4,
@@ -57,7 +57,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 137.57874950408936,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 129.80999755859375
+    "senaste_kurs": 132.3699951171875
    },
    "XOM": {
     "antal": 3,
@@ -68,7 +68,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 163.30999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 154.30999755859375
+    "senaste_kurs": 155.89999389648438
    },
    "SINCH.ST": {
     "antal": 151,
@@ -79,7 +79,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 45.36000061035156,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 43.099998474121094
+    "senaste_kurs": 43.189998626708984
    },
    "SSAB-B.ST": {
     "antal": 68,
@@ -90,7 +90,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 96.05999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 88.55999755859375
+    "senaste_kurs": 93.27999877929688
    },
    "CVX": {
     "antal": 2,
@@ -101,7 +101,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 212.4499969482422,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 200.57000732421875
+    "senaste_kurs": 204.2899932861328
    },
    "MRK": {
     "antal": 4,
@@ -112,7 +112,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 144.55999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 136.02000427246094
+    "senaste_kurs": 136.0800018310547
    },
    "LMT": {
     "antal": 1,
@@ -123,7 +123,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 627.1099853515625,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 601.1599731445312
+    "senaste_kurs": 609.8099975585938
    },
    "EOG": {
     "antal": 4,
@@ -134,7 +134,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 151.4056668319702,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 141.44000244140625
+    "senaste_kurs": 143.57000732421875
    },
    "SWED-A.ST": {
     "antal": 15,
@@ -145,7 +145,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 414.3999938964844,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 387.8999938964844
+    "senaste_kurs": 389.29998779296875
    },
    "SOBI.ST": {
     "antal": 12,
@@ -156,7 +156,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 535.5,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 513.5
+    "senaste_kurs": 510.0
    },
    "NIBE-B.ST": {
     "antal": 145,
@@ -446,7 +446,7 @@
   "justeringar": []
  },
  "vantande_order": [],
- "senast_datum": "2026-12-18",
+ "senast_datum": "2026-12-21",
  "start_datum": "2026-12-02",
  "jamforelse": {
   "SE": {
@@ -592,6 +592,16 @@
    "index_blandat": 99442.85,
    "index_sverige": 98081.95,
    "index_usa": 100803.74
+  },
+  {
+   "datum": "2026-12-21",
+   "varde": 99110.06,
+   "kassa": 13529.24,
+   "antal_innehav": 15,
+   "valutakurs": 10.4858,
+   "index_blandat": 99781.89,
+   "index_sverige": 98614.18,
+   "index_usa": 100949.6
   }
  ],
  "beslut": [
@@ -703,6 +713,12 @@
    "tid": "2026-12-18T23:12+01:00",
    "dagar": [
     "2026-12-18"
+   ]
+  },
+  {
+   "tid": "2026-12-21T23:19+01:00",
+   "dagar": [
+    "2026-12-21"
    ]
   }
  ]
