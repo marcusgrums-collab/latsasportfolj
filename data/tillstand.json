@@ -13,7 +13,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 512.8400268554688,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 487.6199951171875
+    "senaste_kurs": 481.1000061035156
    },
    "PANW": {
     "antal": 1,
@@ -22,9 +22,9 @@
     "namn": "Palo Alto Networks",
     "bransch": "Teknik",
     "kopdatum": "2026-12-03",
-    "hogsta_kurs": 496.6000061035156,
+    "hogsta_kurs": 500.95001220703125,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 496.6000061035156
+    "senaste_kurs": 500.95001220703125
    },
    "TXN": {
     "antal": 2,
@@ -35,7 +35,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 299.8999938964844,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 293.70001220703125
+    "senaste_kurs": 293.69000244140625
    },
    "TGT": {
     "antal": 3,
@@ -46,7 +46,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 178.6999969482422,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 160.38999938964844
+    "senaste_kurs": 157.9499969482422
    },
    "COP": {
     "antal": 4,
@@ -57,7 +57,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 137.57874950408936,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 135.3699951171875
+    "senaste_kurs": 136.24000549316406
    },
    "XOM": {
     "antal": 3,
@@ -68,7 +68,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 163.30999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 159.17999267578125
+    "senaste_kurs": 160.16000366210938
    },
    "SINCH.ST": {
     "antal": 151,
@@ -101,7 +101,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 212.4499969482422,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 208.5
+    "senaste_kurs": 209.72999572753906
    },
    "MRK": {
     "antal": 4,
@@ -112,7 +112,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 144.55999755859375,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 137.8800048828125
+    "senaste_kurs": 138.86000061035156
    },
    "LMT": {
     "antal": 1,
@@ -123,7 +123,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 627.1099853515625,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 620.5599975585938
+    "senaste_kurs": 624.7899780273438
    },
    "EOG": {
     "antal": 4,
@@ -134,7 +134,7 @@
     "kopdatum": "2026-12-03",
     "hogsta_kurs": 151.4056668319702,
     "korning": "2026-12-04T00:24+01:00",
-    "senaste_kurs": 146.3699951171875
+    "senaste_kurs": 147.72000122070312
    },
    "SWED-A.ST": {
     "antal": 15,
@@ -446,7 +446,7 @@
   "justeringar": []
  },
  "vantande_order": [],
- "senast_datum": "2026-12-23",
+ "senast_datum": "2026-12-24",
  "start_datum": "2026-12-02",
  "jamforelse": {
   "SE": {
@@ -622,6 +622,16 @@
    "index_blandat": 100919.52,
    "index_sverige": 100411.73,
    "index_usa": 101427.31
+  },
+  {
+   "datum": "2026-12-24",
+   "varde": 100120.26,
+   "kassa": 13529.24,
+   "antal_innehav": 15,
+   "valutakurs": 10.478,
+   "index_blandat": 101208.01,
+   "index_sverige": 100411.73,
+   "index_usa": 102004.29
   }
  ],
  "beslut": [
@@ -751,6 +761,12 @@
    "tid": "2026-12-23T23:19+01:00",
    "dagar": [
     "2026-12-23"
+   ]
+  },
+  {
+   "tid": "2026-12-24T23:18+01:00",
+   "dagar": [
+    "2026-12-24"
    ]
   }
  ]
